@@ -19,5 +19,4 @@ This system models New Era University's structure using the **Composite Design P
 | College | Sum of all child budgets, recursively |
 
 ## UML Class Diagram
-
-![Composite UMl](uml-placeholder.png)
+![composite.png](composite.png)
